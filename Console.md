@@ -1,1 +1,1 @@
-[[console01.png]]
+[[assets/console01.png]]
