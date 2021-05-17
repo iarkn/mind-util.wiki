@@ -10,7 +10,11 @@ Start the game by loading a world. **Press the F9 key** to access the menu dialo
 
 ### Mobile
 
-Start the game by loading a world. Two buttons should appear at the top-left: a button with the wrench icon and a button with the terminal icon. **Tap the former button (the one with the wrench icon)** to access the menu dialog.
+Start the game by loading a world. Two buttons should appear at the top-left: a button with the wrench icon and a button with the terminal icon as shown below.
+
+[[assets/home01.png]]
+
+**Tap the former button (the one with the wrench icon)** to access the menu dialog.
 
 ## Table of Contents
 
