@@ -16,6 +16,8 @@ Start the game by loading a world. Two buttons should appear at the top-left: a 
 
 **Tap the former button (the one with the wrench icon)** to access the menu dialog.
 
+See [[Utilities Menu]] for more information.
+
 ## Table of Contents
 
 * Accessing the Menu

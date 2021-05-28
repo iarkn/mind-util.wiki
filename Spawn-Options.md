@@ -1,4 +1,4 @@
-The spawn options dialog can be accessed from the button with a pencil icon on the unit spawner interface. Keep in mind that **none of the options are saved when you quit from the game**. Here is what it looks like and the options.
+The spawn options dialog can be accessed from the button with a pencil icon on the unit spawner interface. Keep in mind that **none of the options are saved when you quit from the game**. Here is what it looks like and the available options.
 
 [[assets/spawn-options01.jpg]]
 
