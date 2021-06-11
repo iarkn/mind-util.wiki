@@ -3,5 +3,5 @@ The spawn options dialog can be accessed from the button with a pencil icon on t
 [[assets/spawn-options01.jpg]]
 
 - Spawn amount: How many units are going to be spawned
-- Scatter radius: How far can the unit(s) scatter when spawned, requires "Scatter" to be enabled
+- Scatter radius: How far can the unit(s) scatter when spawned, requires Scatter to be enabled
 - Scatter: Whether to randomize unit spawn position, uses the selected position as the base or center point

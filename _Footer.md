@@ -1,1 +1,1 @@
-**Receptea - Mindustry Utilities** • If you feel like some information is missing, feel free to contribute to this wiki page or ask in [Gitter](https://gitter.im/Receptea/mind-util?utm_source=share-link&utm_medium=link&utm_campaign=share-link). When contributing, please consider the spelling, grammar, and formatting to make things easier to read.
+**Receptea - mind-util** • If you feel like some information is missing, feel free to ask in the [Gitter room](https://gitter.im/Receptea/mind-util?utm_source=share-link&utm_medium=link&utm_campaign=share-link).
