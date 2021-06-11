@@ -1,0 +1,1 @@
+There is no information here, for now. Everything should be self-explanatory enough until the mod settings configuration is implemented.
