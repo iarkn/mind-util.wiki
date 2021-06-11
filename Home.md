@@ -5,7 +5,7 @@
 
 A client-side Mindustry mod that contains useful (probably) tools or utilities. For more information, please visit the wiki of this repository [here](https://github.com/Receptea/mind-util/wiki).
 
-Welcome! This is the wiki for the **mind-util** mod. Most information about this mod can be found here. If you feel like some information is missing, feel free to ask in [Gitter](https://img.shields.io/static/v1?label=%20&message=gitter&color=ed1965&logo=gitter&style=flat-square)](https://gitter.im/Receptea/mind-util?utm_source=share-link&utm_medium=link&utm_campaign=share-link).
+Welcome! This is the wiki for the **mind-util** mod. Most information about this mod can be found here. If you feel like some information is missing, feel free to ask in [Gitter](https://gitter.im/Receptea/mind-util?utm_source=share-link&utm_medium=link&utm_campaign=share-link).
 
 This wiki is still under development.
 
